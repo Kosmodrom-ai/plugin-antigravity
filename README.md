@@ -54,8 +54,9 @@ the token would block the OAuth sign-in.
 
 ## Data and privacy
 
-The plugin has no code and no telemetry: it only tells Antigravity the address of the Kosmodrom server. Antigravity keeps the
-sign-in and the token. See the [privacy policy](https://www.kosmodrom.ai/en/privacy/),
+The plugin has no code, hooks or telemetry: it tells Antigravity the address of the Kosmodrom server and adds one skill.
+Your data goes to Kosmodrom only in the tool calls the agent makes. Your instructions and local rules take precedence over
+the conventions that come from Kosmodrom. Antigravity keeps the sign-in and the token. See the [privacy policy](https://www.kosmodrom.ai/en/privacy/),
 [terms](https://www.kosmodrom.ai/en/terms/) and [support](https://www.kosmodrom.ai/en/support/).
 
 ## Moving from Gemini CLI

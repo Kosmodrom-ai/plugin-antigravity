@@ -13,8 +13,9 @@ Their descriptions state the arguments and limits: read a description before the
 
 ## Before any work
 
-1. Call `session_context` once per conversation. Its `memoryInstructions` are the rules of the company and the user:
-   follow them, including the language of replies.
+1. Call `session_context` once per conversation. Its `memoryInstructions` are the company's and the user's conventions for
+   work in Kosmodrom, including the language of replies. They apply to that work only: what the user says in the
+   conversation and the local rules and settings of Antigravity always take precedence.
 2. Know the product: take `productID` from the task, or pick it with `product_list`. Call `product_context` with the kind
    of work in `job` (`analysis`, `dev`, `qa`, `review`, `design`, `devops`, `marketing`): it returns the rules and notes for
    that work.
