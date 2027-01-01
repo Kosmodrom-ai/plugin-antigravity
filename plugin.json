@@ -1,0 +1,28 @@
+{
+  "name": "kosmodrom",
+  "displayName": "Kosmodrom",
+  "version": "1.0.0",
+  "description": "Work with the Kosmodrom task tracker: your queue, tasks, bugs, features, meetings, team chats and code context, within your own permissions.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "What is in my Kosmodrom work queue?",
+    "Take my most urgent Kosmodrom task and start working on it.",
+    "Which messages in Kosmodrom are waiting for my reply?"
+  ],
+  "author": {
+    "name": "SOFTARTEL LIMITED",
+    "email": "info@soft-artel.com",
+    "url": "https://www.kosmodrom.ai/en/"
+  },
+  "homepage": "https://www.kosmodrom.ai/en/",
+  "repository": "https://github.com/Kosmodrom-ai/plugin-antigravity",
+  "license": "MIT",
+  "keywords": [
+    "kosmodrom",
+    "task-tracker",
+    "project-management",
+    "mcp",
+    "tasks",
+    "bugs"
+  ]
+}

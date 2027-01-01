@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "kosmodrom": {
+      "serverUrl": "https://mcp-pat.kosmodrom.ai",
+      "headers": {
+        "Authorization": "Bearer ${KOSMODROM_TOKEN}"
+      },
+      "variables": [
+        {
+          "name": "KOSMODROM_TOKEN",
+          "title": "Kosmodrom personal access token",
+          "description": "Issue it in your Kosmodrom profile, AI Agents tab. The read scope is enough to look around; add write to create and move tasks.",
+          "link": "https://www.kosmodrom.ai/en/mcp/"
+        }
+      ]
+    }
+  }
+}

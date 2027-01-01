@@ -1,0 +1,29 @@
+{
+  "name": "kosmodrom-token",
+  "displayName": "Kosmodrom (personal token)",
+  "version": "1.0.0",
+  "description": "Kosmodrom task tracker with a personal access token instead of browser sign-in: for servers without a browser and other headless environments.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "What is in my Kosmodrom work queue?",
+    "Take my most urgent Kosmodrom task and start working on it.",
+    "Which messages in Kosmodrom are waiting for my reply?"
+  ],
+  "author": {
+    "name": "SOFTARTEL LIMITED",
+    "email": "info@soft-artel.com",
+    "url": "https://www.kosmodrom.ai/en/"
+  },
+  "homepage": "https://www.kosmodrom.ai/en/",
+  "repository": "https://github.com/Kosmodrom-ai/plugin-antigravity",
+  "license": "MIT",
+  "keywords": [
+    "kosmodrom",
+    "task-tracker",
+    "project-management",
+    "mcp",
+    "tasks",
+    "bugs",
+    "pat"
+  ]
+}
