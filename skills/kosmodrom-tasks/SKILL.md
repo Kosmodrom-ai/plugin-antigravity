@@ -36,8 +36,9 @@ After the conversation has been compacted, call both again.
 | Find a task | `task_search` with a short phrase |
 | Create a task or a bug | `create_rules`, then `task_create` or `bug_create` |
 
-The queue, a task, a feature, the inbox and a meeting appear as cards. Do not repeat a card in text: add only what it
-does not show. Buttons on a card send you a ready message: treat it as a request from the user.
+Some surfaces show the queue, a task, a feature, the inbox and a meeting as a card: then do not repeat it in text, add only
+what it does not show. Where there is no card, in a terminal for example, put the requested data into the text. Buttons on a
+card send you a ready message: treat it as a request from the user.
 
 ## Working on a task
 

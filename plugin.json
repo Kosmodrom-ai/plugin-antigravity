@@ -1,7 +1,7 @@
 {
   "name": "kosmodrom",
   "displayName": "Kosmodrom",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Work with the Kosmodrom task tracker: your queue, tasks, bugs, features, meetings, team chats and code context, within your own permissions.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [

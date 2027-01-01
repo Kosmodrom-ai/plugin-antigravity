@@ -1,7 +1,7 @@
 {
   "name": "kosmodrom-token",
   "displayName": "Kosmodrom (personal token)",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Kosmodrom task tracker with a personal access token instead of browser sign-in: for servers without a browser and other headless environments.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
